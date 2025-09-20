@@ -1,11 +1,9 @@
-package app;
 
-public class ModernAppliancesApp {
+import app.ModernAppliancesApp;
 
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-
-	}
-
+public class ModernAppliances {
+    public static void main(String[] args) {
+        ModernAppliancesApp.main(args);
+    }
 }
-
+ 
